@@ -1,46 +1,39 @@
 import { content } from '../data/content'
 
-const tones = {
-  sky: 'from-sky-mist/90 via-white/70 to-white/40',
-  mint: 'from-mint-mist/90 via-white/70 to-white/40',
+const tints = {
+  sky: 'tile-sky',
+  mint: 'tile-mint',
 } as const
+
+const spans = ['md:col-span-1 lg:col-span-7', 'md:col-span-1 lg:col-span-5', 'md:col-span-2 lg:col-span-12']
 
 export function Projects() {
   return (
-    <section id="work" className="scroll-mt-24 py-20 sm:py-24">
+    <section id="work" className="scroll-mt-24 py-4 sm:py-6">
       <div className="shell">
-        <div className="flex flex-wrap items-end justify-between gap-6" data-reveal>
+        <div className="bento flex flex-wrap items-end justify-between gap-4 px-7 py-6 sm:px-9">
           <div>
-            <p className="eyebrow mb-5">Selected work</p>
-            <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.01em] sm:text-5xl">
-              Things I’ve made
-            </h2>
+            <p className="eyebrow">Selected work</p>
+            <h2 className="h2 mt-3">Things I’ve made</h2>
           </div>
-          <p className="max-w-xs text-sm leading-7 text-ink-soft">
+          <p className="max-w-xs text-sm leading-6 text-ink-soft">
             A few projects that show how I think, design, and build. Swap these for your own case
             studies.
           </p>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-12 lg:gap-5">
           {content.projects.map((project, index) => (
             <a
               key={project.title}
               href={project.href}
               data-reveal
               style={{ transitionDelay: `${index * 90}ms` }}
-              className={`group relative flex flex-col justify-between overflow-hidden rounded-[2rem] border border-white/80 bg-gradient-to-br p-7 shadow-[0_30px_70px_-55px_rgba(56,86,128,0.65)] transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_36px_80px_-50px_rgba(56,86,128,0.6)] sm:p-8 ${
-                tones[project.tone]
-              } ${
-                index === content.projects.length - 1 && content.projects.length % 2 === 1
-                  ? 'md:col-span-2 lg:col-span-1'
-                  : ''
-              }`}
+              className={`bento group relative flex flex-col justify-between overflow-hidden p-7 transition-all duration-500 hover:-translate-y-1.5 hover:shadow-[0_36px_80px_-50px_rgba(40,80,125,0.6)] sm:p-8 ${tints[project.tone]} ${spans[index] ?? ''}`}
             >
-              <div
-                aria-hidden="true"
-                className="absolute -right-16 -top-16 h-40 w-40 rounded-full bg-white/50 blur-2xl transition-transform duration-700 group-hover:scale-125"
-              />
+              <span className="pointer-events-none absolute -bottom-6 right-4 font-display text-[7rem] font-bold leading-none text-ink/[0.05]">
+                0{index + 1}
+              </span>
 
               <div className="relative">
                 <div className="flex items-start justify-between gap-4">
@@ -60,17 +53,23 @@ export function Projects() {
                   </span>
                 </div>
 
-                <h3 className="mt-9 font-display text-3xl leading-tight tracking-[-0.01em]">
+                <h3
+                  className={`mt-8 font-display font-semibold tracking-[-0.025em] ${
+                    index === 2 ? 'text-3xl' : 'text-2xl'
+                  }`}
+                >
                   {project.title}
                 </h3>
-                <p className="mt-3 text-sm leading-7 text-ink-soft">{project.description}</p>
+                <p className="mt-2 max-w-md text-sm leading-6 text-ink-soft">
+                  {project.description}
+                </p>
               </div>
 
-              <ul className="relative mt-8 flex flex-wrap gap-2">
+              <ul className="relative mt-7 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
                   <li
                     key={tag}
-                    className="rounded-full border border-white/80 bg-white/50 px-2.5 py-1 text-[11px] text-ink-soft"
+                    className="rounded-lg border border-white/80 bg-white/50 px-2.5 py-1 text-[11px] text-ink-soft"
                   >
                     {tag}
                   </li>

@@ -1,8 +1,9 @@
 @import 'tailwindcss';
 
 @theme {
-  --font-display: 'Instrument Serif', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-display: 'Space Grotesk', 'Inter', ui-sans-serif, system-ui, sans-serif;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', Consolas, monospace;
 
   --color-paper: #fbfdff;
   --color-ink: #1a2836;
@@ -11,10 +12,10 @@
   --color-sky-mist: #eaf5fc;
   --color-mint-wash: #a9e7df;
   --color-mint-mist: #e6faf6;
-  --color-aqua: #2aa89c;
-  --color-aqua-soft: #8fe0d7;
   --color-pink-wash: #f7c6dc;
   --color-pink-mist: #fdeff6;
+  --color-aqua: #2aa89c;
+  --color-aqua-soft: #8fe0d7;
   --color-line: #e2e9f1;
 }
 
@@ -36,21 +37,34 @@
   :focus-visible {
     outline: 2px solid var(--color-sky-wash);
     outline-offset: 3px;
-    border-radius: 4px;
+    border-radius: 6px;
   }
 }
 
 @layer components {
   .shell {
-    @apply mx-auto w-full max-w-5xl px-6 sm:px-8;
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-7;
   }
 
   .eyebrow {
-    @apply text-[11px] font-medium uppercase tracking-[0.32em] text-ink-soft;
+    @apply text-[11px] font-medium uppercase tracking-[0.28em] text-ink-soft;
   }
 
-  .card {
-    @apply rounded-[2rem] border border-white/80 bg-white/60 shadow-[0_30px_80px_-50px_rgba(40,80,125,0.5)] backdrop-blur-md;
+  .h2 {
+    @apply font-display text-3xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-4xl;
+  }
+
+  /* Bento tile */
+  .bento {
+    @apply rounded-[2rem] border border-white/80 bg-white/60 shadow-[0_30px_80px_-55px_rgba(40,80,125,0.55)] backdrop-blur-md;
+  }
+
+  .tile-sky {
+    @apply bg-gradient-to-br from-sky-mist/85 via-white/65 to-white/40;
+  }
+
+  .tile-mint {
+    @apply bg-gradient-to-br from-mint-mist/90 via-white/65 to-white/40;
   }
 
   .btn-primary {
@@ -62,7 +76,7 @@
   }
 
   .link-underline {
-    background-image: linear-gradient(to right, var(--color-sky-wash), var(--color-mint-wash));
+    background-image: linear-gradient(to right, var(--color-sky-wash), var(--color-aqua-soft));
     background-repeat: no-repeat;
     background-position: 0 100%;
     background-size: 0% 2px;

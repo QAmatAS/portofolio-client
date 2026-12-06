@@ -1,37 +1,34 @@
 import { content } from '../data/content'
 
+const tints = ['tile-sky', 'tile-mint', '', 'tile-mint']
+
 export function About() {
   return (
-    <section id="about" className="scroll-mt-24 py-20 sm:py-24">
-      <div className="shell grid gap-12 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
-        <div data-reveal>
-          <p className="eyebrow mb-5">About</p>
-          <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.01em] sm:text-5xl">
-            {content.about.title}
-          </h2>
-          <div
-            aria-hidden="true"
-            className="mt-6 h-px w-24 bg-gradient-to-r from-mint-wash to-transparent"
-          />
-        </div>
+    <section id="about" className="scroll-mt-24 py-4 sm:py-6">
+      <div className="shell grid gap-4 lg:grid-cols-12 lg:gap-5">
+        <div className="bento p-7 sm:p-9 lg:col-span-8">
+          <p className="eyebrow">About</p>
+          <h2 className="h2 mt-4">{content.about.title}</h2>
 
-        <div data-reveal style={{ transitionDelay: '100ms' }}>
-          <div className="space-y-5 text-[15px] leading-8 text-ink-soft sm:text-base">
+          <div className="mt-5 space-y-4 text-[15px] leading-7 text-ink-soft">
             {content.about.paragraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 24)}>{paragraph}</p>
             ))}
           </div>
+        </div>
 
-          <dl className="mt-9 grid gap-x-8 gap-y-6 border-t border-line pt-8 sm:grid-cols-2">
-            {content.about.facts.map((fact) => (
-              <div key={fact.label}>
-                <dt className="text-[10px] uppercase tracking-[0.28em] text-ink-soft/70">
-                  {fact.label}
-                </dt>
-                <dd className="mt-1.5 text-sm text-ink">{fact.value}</dd>
-              </div>
-            ))}
-          </dl>
+        <div className="grid grid-cols-2 gap-4 lg:col-span-4 lg:gap-5">
+          {content.about.facts.map((fact, index) => (
+            <div
+              key={fact.label}
+              className={`bento flex min-h-[118px] flex-col justify-between p-5 ${tints[index % tints.length] ?? ''}`}
+            >
+              <p className="text-[10px] uppercase tracking-[0.24em] text-ink-soft/70">
+                {fact.label}
+              </p>
+              <p className="mt-3 text-sm font-medium text-ink">{fact.value}</p>
+            </div>
+          ))}
         </div>
       </div>
     </section>

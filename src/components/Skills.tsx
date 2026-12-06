@@ -1,45 +1,40 @@
 import { content } from '../data/content'
 
+const tints = ['tile-sky', 'tile-mint', '']
+
 export function Skills() {
   return (
-    <section id="skills" className="scroll-mt-24 py-20 sm:py-24">
+    <section id="skills" className="scroll-mt-24 py-4 sm:py-6">
       <div className="shell">
-        <div className="flex flex-wrap items-end justify-between gap-6" data-reveal>
+        <div className="bento flex flex-wrap items-end justify-between gap-4 px-7 py-6 sm:px-9">
           <div>
-            <p className="eyebrow mb-5">Skills</p>
-            <h2 className="font-display text-4xl leading-[1.05] tracking-[-0.01em] sm:text-5xl">
-              What I work with
-            </h2>
+            <p className="eyebrow">Skills</p>
+            <h2 className="h2 mt-3">What I work with</h2>
           </div>
+          <p className="max-w-xs text-sm leading-6 text-ink-soft">
+            The tools and practices I reach for when turning an idea into something shipped.
+          </p>
         </div>
 
-        <div className="card mt-12 overflow-hidden" data-reveal style={{ transitionDelay: '80ms' }}>
-          <div className="grid gap-10 p-7 sm:grid-cols-3 sm:p-10">
-            {content.skills.map((group, index) => (
-              <div
-                key={group.group}
-                className={
-                  index > 0
-                    ? 'sm:border-l sm:border-line sm:pl-10'
-                    : undefined
-                }
-              >
-                <h3 className="font-display text-xl italic text-ink/80">{group.group}</h3>
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {group.items.map((item) => (
-                    <li
-                      key={item}
-                      className={`rounded-full border border-white/90 bg-gradient-to-br from-white/80 px-3 py-1.5 text-xs text-ink-soft ${
-                        index === 1 ? 'to-mint-mist/60' : 'to-sky-mist/60'
-                      }`}
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+        <div className="mt-4 grid gap-4 sm:grid-cols-3 lg:gap-5">
+          {content.skills.map((group, index) => (
+            <div
+              key={group.group}
+              className={`bento flex min-h-[210px] flex-col p-6 sm:p-7 ${tints[index % tints.length] ?? ''}`}
+            >
+              <h3 className="font-display text-lg font-semibold tracking-[-0.01em]">
+                {group.group}
+              </h3>
+              <ul className="mt-5 space-y-2.5">
+                {group.items.map((item) => (
+                  <li key={item} className="flex items-center gap-2.5 text-sm text-ink-soft">
+                    <span className="h-1.5 w-1.5 rounded-full bg-aqua/80" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </div>
     </section>
