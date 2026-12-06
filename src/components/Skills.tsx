@@ -29,7 +29,9 @@ export function Skills() {
                   {group.items.map((item) => (
                     <li
                       key={item}
-                      className="rounded-full border border-white/90 bg-gradient-to-br from-white/80 to-sky-mist/50 px-3 py-1.5 text-xs text-ink-soft"
+                      className={`rounded-full border border-white/90 bg-gradient-to-br from-white/80 px-3 py-1.5 text-xs text-ink-soft ${
+                        index === 1 ? 'to-mint-mist/60' : 'to-sky-mist/60'
+                      }`}
                     >
                       {item}
                     </li>

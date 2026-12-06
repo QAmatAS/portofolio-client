@@ -2,7 +2,7 @@ import { content } from '../data/content'
 
 const tones = {
   sky: 'from-sky-mist/90 via-white/70 to-white/40',
-  pink: 'from-pink-mist/90 via-white/70 to-white/40',
+  mint: 'from-mint-mist/90 via-white/70 to-white/40',
 } as const
 
 export function Projects() {

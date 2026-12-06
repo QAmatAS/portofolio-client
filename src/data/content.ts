@@ -50,7 +50,7 @@ export const content = {
         'Another placeholder project. Mention your role, the team, and one result you are proud of, like a metric or a shipped feature.',
       tags: ['Mobile app', 'UI/UX', 'Prototyping'],
       href: '#',
-      tone: 'pink' as const,
+      tone: 'mint' as const,
     },
     {
       title: 'Project Three',

@@ -11,7 +11,7 @@ export function About() {
           </h2>
           <div
             aria-hidden="true"
-            className="mt-6 h-px w-24 bg-gradient-to-r from-pink-wash to-transparent"
+            className="mt-6 h-px w-24 bg-gradient-to-r from-mint-wash to-transparent"
           />
         </div>
 

@@ -29,7 +29,7 @@ export function Nav() {
     >
       <div className="shell flex h-16 items-center justify-between gap-4">
         <a href="#top" className="group flex items-center gap-3" aria-label="Back to top">
-          <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-sky-mist to-pink-mist font-display text-sm text-ink shadow-[inset_0_0_0_1px_rgba(255,255,255,0.9)]">
+          <span className="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-sky-mist to-mint-mist font-display text-sm text-ink shadow-[inset_0_0_0_1px_rgba(255,255,255,0.9)]">
             {content.initials}
           </span>
           <span className="font-display text-lg tracking-wide">{content.name}</span>

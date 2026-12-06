@@ -12,8 +12,8 @@ export function Hero() {
             data-reveal
           >
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-pink-wash opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-pink-wash" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-aqua/60" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-aqua" />
             </span>
             {content.availability}
           </p>
@@ -28,12 +28,14 @@ export function Hero() {
             style={{ transitionDelay: '120ms' }}
           >
             {firstWord}{' '}
-            <span className="italic text-ink/75">{restWords.join(' ')}</span>
+            <span className="bg-gradient-to-r from-[#2c5f8a] via-[#3388ad] to-[#2f9d92] bg-clip-text italic text-transparent">
+              {restWords.join(' ')}
+            </span>
           </h1>
 
           <div
             aria-hidden="true"
-            className="mt-4 h-1.5 w-40 -rotate-1 rounded-full bg-gradient-to-r from-sky-wash via-pink-wash to-transparent"
+            className="mt-4 h-1.5 w-40 -rotate-1 rounded-full bg-gradient-to-r from-sky-wash via-mint-wash to-transparent"
             data-reveal
             style={{ transitionDelay: '180ms' }}
           />
@@ -103,18 +105,20 @@ export function Hero() {
         >
           <div
             aria-hidden="true"
-            className="absolute -inset-10 rounded-[46%_54%_52%_48%/54%_46%_54%_46%] bg-gradient-to-br from-sky-mist via-white/30 to-pink-mist blur-2xl"
+            className="absolute -inset-10 rounded-[46%_54%_52%_48%/54%_46%_54%_46%] bg-gradient-to-br from-sky-mist via-white/30 to-mint-mist blur-2xl"
           />
 
           {/* Swap this block for your own photo: <img src="/portrait.jpg" alt="..." className="h-full w-full object-cover" /> */}
           <div className="card relative aspect-[4/5] overflow-hidden !rounded-[45%_55%_48%_52%/52%_48%_55%_45%]">
             <div
               aria-hidden="true"
-              className="absolute inset-0 bg-[radial-gradient(circle_at_28%_22%,#dcf0fb,transparent_58%),radial-gradient(circle_at_76%_82%,#fbe1ee,transparent_62%)]"
+              className="absolute inset-0 bg-[radial-gradient(circle_at_28%_22%,#dcf0fb,transparent_58%),radial-gradient(circle_at_76%_82%,#d8f4ee,transparent_62%)]"
             />
             <div className="absolute inset-4 rounded-[42%_58%_46%_54%/54%_44%_56%_46%] border border-white/70" />
             <div className="relative flex h-full flex-col items-center justify-center gap-3">
-              <span className="font-display text-7xl italic text-ink/70">{content.initials}</span>
+              <span className="bg-gradient-to-br from-[#2c5f8a] to-[#2aa89c] bg-clip-text font-display text-7xl italic text-transparent">
+                {content.initials}
+              </span>
               <span className="text-[10px] uppercase tracking-[0.34em] text-ink-soft/70">
                 Portrait
               </span>
@@ -122,7 +126,7 @@ export function Hero() {
           </div>
 
           <div className="absolute -bottom-5 left-1/2 flex w-max -translate-x-1/2 items-center gap-3 rounded-2xl border border-white/80 bg-white/70 px-4 py-2.5 shadow-[0_18px_40px_-28px_rgba(56,86,128,0.6)] backdrop-blur-md">
-            <span className="h-2 w-2 rounded-full bg-gradient-to-br from-sky-wash to-pink-wash" />
+            <span className="h-2 w-2 rounded-full bg-gradient-to-br from-sky-wash to-aqua-soft" />
             <span className="text-xs text-ink-soft">{content.location}</span>
           </div>
         </div>

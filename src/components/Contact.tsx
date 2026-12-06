@@ -66,7 +66,7 @@ export function Contact() {
           />
           <div
             aria-hidden="true"
-            className="absolute -bottom-28 -right-20 h-80 w-80 rounded-full bg-pink-mist/90 blur-2xl"
+            className="absolute -bottom-28 -right-20 h-80 w-80 rounded-full bg-mint-mist/90 blur-2xl"
           />
 
           <div className="relative grid gap-12 p-7 sm:p-10 lg:grid-cols-2 lg:gap-16 lg:p-14">

@@ -12,21 +12,21 @@ export function WatercolorBackdrop() {
         className="wash-blob drift-b top-[16%] -left-56 h-[38rem] w-[38rem]"
         style={{
           background:
-            'radial-gradient(circle at 60% 40%, rgba(247,198,220,0.85), rgba(247,198,220,0) 68%)',
+            'radial-gradient(circle at 60% 40%, rgba(169,231,223,0.8), rgba(169,231,223,0) 68%)',
         }}
       />
       <div
         className="wash-blob drift-a top-[58%] -right-40 h-[34rem] w-[34rem]"
         style={{
           background:
-            'radial-gradient(circle at 40% 55%, rgba(247,198,220,0.7), rgba(247,198,220,0) 70%)',
+            'radial-gradient(circle at 40% 55%, rgba(150,208,240,0.6), rgba(150,208,240,0) 70%)',
         }}
       />
       <div
         className="wash-blob drift-b top-[82%] left-[8%] h-[30rem] w-[30rem]"
         style={{
           background:
-            'radial-gradient(circle at 50% 45%, rgba(185,223,245,0.65), rgba(185,223,245,0) 70%)',
+            'radial-gradient(circle at 50% 45%, rgba(247,198,220,0.35), rgba(247,198,220,0) 70%)',
         }}
       />
       <div className="paper-grain" />
