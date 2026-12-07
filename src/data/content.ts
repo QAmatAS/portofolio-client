@@ -15,6 +15,16 @@ export const content = {
     lead: 'Design that works.',
     tail: 'Built to last.',
   },
+  portrait: {
+    image: '/images/portrait.jpg',
+    alt: 'Portrait of Avery Tan',
+  },
+  featuredProject: {
+    title: 'Northwind Studio',
+    meta: 'Architecture portfolio',
+    year: '2025',
+    image: '/images/featured-northwind.jpg',
+  },
   services: [
     {
       title: 'Product design',
@@ -64,6 +74,7 @@ export const content = {
         'A budgeting dashboard for freelancers. Rebuilt onboarding and reporting so people reach their first useful insight in under a minute.',
       tags: ['Product design', 'React', 'Design system'],
       href: 'https://example.com',
+      image: '/images/project-ledger.jpg',
     },
     {
       title: 'Northwind Studio',
@@ -72,6 +83,7 @@ export const content = {
         'A portfolio and booking site for an architecture practice. Image-first layout, flexible case studies, and a calm enquiry flow.',
       tags: ['Web design', 'Next.js', 'CMS'],
       href: 'https://example.com',
+      image: '/images/project-northwind.jpg',
     },
     {
       title: 'Pulse',
@@ -80,6 +92,7 @@ export const content = {
         'A habit tracker built around gentle streaks and weekly reviews. Designed the core loop, then built the marketing site.',
       tags: ['Mobile app', 'UI/UX', 'Prototyping'],
       href: 'https://example.com',
+      image: '/images/project-pulse.jpg',
     },
   ],
 

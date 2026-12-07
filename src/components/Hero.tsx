@@ -61,31 +61,33 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mt-10 overflow-hidden rounded-2xl" data-reveal>
-          <div className="relative aspect-[21/9] bg-[linear-gradient(135deg,#e9e8e2,#d9d9d1_55%,#c9cac0)]">
-            <div
-              className="absolute inset-0 opacity-40"
-              style={{
-                backgroundImage:
-                  'linear-gradient(to right, rgba(20,22,19,0.06) 1px, transparent 1px), linear-gradient(to bottom, rgba(20,22,19,0.06) 1px, transparent 1px)',
-                backgroundSize: '72px 72px',
-              }}
+        <div className="mt-10 overflow-hidden rounded-2xl bg-line" data-reveal>
+          <div className="relative aspect-[21/9]">
+            <img
+              src={content.featuredProject.image}
+              alt={`${content.featuredProject.title} project preview`}
+              loading="lazy"
+              className="absolute inset-0 h-full w-full object-cover"
             />
-            <span className="absolute left-6 top-5 text-[10px] uppercase tracking-[0.26em] text-ink/50">
+            <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/5 to-black/15" />
+
+            <span className="absolute left-6 top-5 rounded-full bg-black/30 px-2.5 py-1 text-[10px] uppercase tracking-[0.26em] text-white/85 backdrop-blur-sm">
               Fig. 01 — Featured project
             </span>
-            <span className="absolute bottom-5 right-6 text-[10px] uppercase tracking-[0.26em] text-ink/50">
-              2025
+            <span className="absolute right-6 top-5 rounded-full bg-black/30 px-2.5 py-1 text-[10px] uppercase tracking-[0.26em] text-white/85 backdrop-blur-sm">
+              {content.featuredProject.year}
             </span>
-            <div className="absolute inset-0 grid place-items-center">
-              <div className="text-center">
-                <p className="font-display text-4xl tracking-[-0.04em] text-ink/20 sm:text-6xl">
-                  Northwind Studio
+
+            <div className="absolute bottom-5 left-6 right-6 flex items-end justify-between gap-4">
+              <div>
+                <p className="text-[10px] uppercase tracking-[0.24em] text-white/65">
+                  {content.featuredProject.meta}
                 </p>
-                <p className="mt-3 text-[10px] uppercase tracking-[0.24em] text-ink/40">
-                  Architecture portfolio — 2025
+                <p className="mt-1.5 font-display text-3xl tracking-[-0.03em] text-white sm:text-5xl">
+                  {content.featuredProject.title}
                 </p>
               </div>
+              <span className="hidden text-xs text-white/70 sm:inline">View project ↗</span>
             </div>
           </div>
         </div>

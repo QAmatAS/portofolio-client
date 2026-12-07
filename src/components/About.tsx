@@ -6,16 +6,18 @@ export function About() {
       <div className="shell grid gap-10 py-16 sm:py-20 lg:grid-cols-[0.42fr_0.58fr] lg:gap-16">
         <div data-reveal>
           <p className="eyebrow">About</p>
-          <div className="relative mt-6 aspect-[4/5] overflow-hidden rounded-2xl bg-[linear-gradient(150deg,#e7e6df,#d6d6cd_60%,#c6c7bc)]">
-            <div className="absolute inset-0 grid place-items-center">
-              <span className="font-display text-6xl font-medium tracking-[-0.04em] text-ink/25">
-                {content.initials}
-              </span>
-            </div>
-            <span className="absolute left-5 top-5 text-[10px] uppercase tracking-[0.24em] text-ink/45">
+          <div className="relative mt-6 aspect-[4/5] overflow-hidden rounded-2xl bg-line">
+            <img
+              src={content.portrait.image}
+              alt={content.portrait.alt}
+              loading="lazy"
+              className="h-full w-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/10" />
+            <span className="absolute left-5 top-5 rounded-full bg-black/30 px-2.5 py-1 text-[10px] uppercase tracking-[0.24em] text-white/85 backdrop-blur-sm">
               Portrait
             </span>
-            <span className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-ink/45">
+            <span className="absolute bottom-5 left-5 right-5 flex items-center justify-between text-[10px] uppercase tracking-[0.2em] text-white/80">
               <span>{content.name}</span>
               <span>Fig. 02</span>
             </span>

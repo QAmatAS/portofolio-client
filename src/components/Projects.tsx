@@ -23,8 +23,16 @@ export function Projects() {
               style={{ transitionDelay: `${index * 80}ms` }}
               className="group flex flex-col gap-4 border-t border-line py-7 transition-colors hover:bg-accent-soft/40 sm:flex-row sm:items-center sm:justify-between sm:py-8"
             >
-              <div className="flex items-baseline gap-6 sm:gap-8">
+              <div className="flex items-center gap-5 sm:gap-7">
                 <span className="text-[11px] text-muted">0{index + 1}</span>
+                <div className="h-14 w-20 shrink-0 overflow-hidden rounded-md bg-line/60 sm:h-16 sm:w-24">
+                  <img
+                    src={project.image}
+                    alt=""
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
                 <div>
                   <h3 className="font-display text-2xl font-medium tracking-[-0.02em] transition-colors group-hover:text-accent sm:text-3xl">
                     {project.title}
