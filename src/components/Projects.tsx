@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { content } from '../data/content'
 
 export function Projects() {
@@ -16,9 +17,9 @@ export function Projects() {
 
         <div className="mt-10 border-b border-line">
           {content.projects.map((project, index) => (
-            <a
-              key={project.title}
-              href={project.href}
+            <Link
+              key={project.slug}
+              to={`/work/${project.slug}`}
               data-reveal
               style={{ transitionDelay: `${index * 80}ms` }}
               className="group flex flex-col gap-4 border-t border-line py-7 transition-colors hover:bg-accent-soft/40 sm:flex-row sm:items-center sm:justify-between sm:py-8"
@@ -55,12 +56,12 @@ export function Projects() {
                   </svg>
                 </span>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
 
-        <a
-          href="#contact"
+        <Link
+          to="/#contact"
           className="link-line mt-8 inline-flex items-center gap-2 text-sm font-medium"
         >
           Have a project in mind? Let’s talk
@@ -73,7 +74,7 @@ export function Projects() {
               strokeLinejoin="round"
             />
           </svg>
-        </a>
+        </Link>
       </div>
     </section>
   )

@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { content } from '../data/content'
 
 const links = [
-  { label: 'Work', href: '#work' },
-  { label: 'Services', href: '#services' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Work', to: '/#work' },
+  { label: 'Services', to: '/#services' },
+  { label: 'About', to: '/#about' },
+  { label: 'Contact', to: '/#contact' },
 ]
 
 export function Nav() {
@@ -26,22 +27,22 @@ export function Nav() {
       }`}
     >
       <div className="shell flex h-16 items-center justify-between gap-6">
-        <a href="#top" className="flex items-baseline gap-1" aria-label="Back to top">
+        <Link to="/" className="flex items-baseline gap-1" aria-label="Back to top">
           <span className="font-display text-lg font-semibold tracking-[-0.03em]">
             {content.name}
           </span>
           <span className="text-[10px] text-muted">®</span>
-        </a>
+        </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
+            <Link
+              key={link.to}
+              to={link.to}
               className="text-sm text-muted transition-colors hover:text-ink"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -50,9 +51,9 @@ export function Nav() {
             <span className="h-1.5 w-1.5 rounded-full bg-accent" />
             Available
           </span>
-          <a href="#contact" className="btn-dark hidden !px-5 !py-2.5 !text-xs md:inline-flex">
+          <Link to="/#contact" className="btn-dark hidden !px-5 !py-2.5 !text-xs md:inline-flex">
             Let’s talk
-          </a>
+          </Link>
           <button
             type="button"
             className="grid h-10 w-10 place-items-center rounded-full border border-line text-ink md:hidden"
@@ -90,22 +91,22 @@ export function Nav() {
       >
         <nav className="shell flex flex-col py-3" aria-label="Mobile">
           {links.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
+            <Link
+              key={link.to}
+              to={link.to}
               onClick={() => setOpen(false)}
               className="border-b border-line/70 py-3 text-sm text-muted transition-colors hover:text-ink"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
-          <a
-            href="#contact"
+          <Link
+            to="/#contact"
             onClick={() => setOpen(false)}
             className="mt-4 rounded-full bg-ink py-3 text-center text-sm font-medium text-paper"
           >
             Let’s talk
-          </a>
+          </Link>
         </nav>
       </div>
     </header>

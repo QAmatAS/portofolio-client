@@ -20,11 +20,31 @@ Copy `.env.example` to `.env` if you need to override the API location.
 
 ## Customize
 
-- `src/data/content.ts` — name, headline, tagline, services, projects, about, socials, email.
-- `src/components/Hero.tsx` — replace the workspace image placeholder with your own visual.
+- `src/data/content.ts` — name, headline, tagline, services, projects (including case-study copy), about, socials, email.
+- `src/pages/ProjectDetail.tsx` — layout of each project case study.
+- `src/components/Hero.tsx` — replace the featured-project image / copy.
 - `src/components/About.tsx` — replace the portrait placeholder with your photo.
 - `src/index.css` — the palette and fonts live in the `@theme` block.
 - `index.html` — title, meta description, favicon.
+
+## Project pages
+
+Each row in **Recent projects** links to `/work/:slug`, rendered by `src/pages/ProjectDetail.tsx`.
+Case-study content lives on each project in `src/data/content.ts`:
+
+```ts
+{
+  slug: 'ledger',
+  title: 'Ledger',
+  // …summary fields…
+  role, timeline, team, stack,
+  context, approach: [{ title, body }],
+  outcome, metrics: [{ value, label }],
+  quote: { text, name, role },
+}
+```
+
+`vercel.json` rewrites `/work/*` to `index.html` so direct links (and refreshes) work on Vercel.
 
 ## Deploy to Vercel
 

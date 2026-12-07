@@ -9,9 +9,13 @@ export function Footer() {
         </p>
         <div className="flex items-center gap-6">
           <span className="hidden sm:inline">{content.location}</span>
-          <a href="#top" className="link-line transition-colors hover:text-ink">
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="link-line transition-colors hover:text-ink"
+          >
             Back to top ↑
-          </a>
+          </button>
         </div>
       </div>
     </footer>
