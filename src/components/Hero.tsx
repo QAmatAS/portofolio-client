@@ -1,6 +1,6 @@
 import { content } from '../data/content'
 
-const clients = ['Northwind', 'Studio Oak', 'Fieldwork', 'Monogram', 'Baseline']
+const clients = ['Northwind', 'Ledger', 'Pulse', 'Fieldnote', 'Atlas']
 
 export function Hero() {
   return (
@@ -47,7 +47,7 @@ export function Hero() {
               <p className="text-[10px] uppercase tracking-[0.22em] text-muted">Availability</p>
               <p className="mt-1.5 flex items-center gap-2 text-sm">
                 <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-                Open for projects
+                Booking Q1 2027
               </p>
             </div>
             <div>
@@ -72,15 +72,20 @@ export function Hero() {
               }}
             />
             <span className="absolute left-6 top-5 text-[10px] uppercase tracking-[0.26em] text-ink/50">
-              Fig. 01 — Workspace
+              Fig. 01 — Featured project
             </span>
             <span className="absolute bottom-5 right-6 text-[10px] uppercase tracking-[0.26em] text-ink/50">
-              2022 — 2026
+              2025
             </span>
             <div className="absolute inset-0 grid place-items-center">
-              <p className="font-display text-4xl tracking-[-0.04em] text-ink/15 sm:text-6xl">
-                Selected work
-              </p>
+              <div className="text-center">
+                <p className="font-display text-4xl tracking-[-0.04em] text-ink/20 sm:text-6xl">
+                  Northwind Studio
+                </p>
+                <p className="mt-3 text-[10px] uppercase tracking-[0.24em] text-ink/40">
+                  Architecture portfolio — 2025
+                </p>
+              </div>
             </div>
           </div>
         </div>

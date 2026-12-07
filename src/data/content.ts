@@ -1,14 +1,16 @@
 /**
  * Everything you need to personalize the site lives in this file.
  * Replace the placeholder text, links and image, and the whole site updates.
+ *
+ * All content below is dummy data for a fictional designer, "Avery Tan".
  */
 
 export const content = {
-  name: 'Your Name',
-  initials: 'YN',
+  name: 'Avery Tan',
+  initials: 'AT',
   role: 'Product Designer & Frontend Developer',
   tagline:
-    'I design and build calm, thoughtful digital products — the kind that feel effortless to use.',
+    'I help small teams turn rough ideas into clear, dependable web products — from the first sketch to the shipped interface.',
   headline: {
     lead: 'Design that works.',
     tail: 'Built to last.',
@@ -17,70 +19,67 @@ export const content = {
     {
       title: 'Product design',
       description:
-        'Research, flows, interface design, and prototypes — from the first sketch to a product people can use.',
+        'Discovery, flows, wireframes, and high-fidelity UI — shaped around the problem, not the trend.',
     },
     {
       title: 'Frontend development',
       description:
-        'Fast, accessible React and TypeScript builds with clean, maintainable code and careful motion.',
+        'Production-ready React and TypeScript with accessible components, sensible state, and fast page loads.',
     },
     {
       title: 'Design systems',
       description:
-        'Tokens, components, and documentation that keep a growing product consistent and easy to extend.',
+        'Tokens, component libraries, and documentation that keep a growing product consistent without slowing the team down.',
     },
   ],
-  availability: 'Available for freelance projects',
-  location: 'Based in Your City · Working worldwide',
-  email: 'hello@yourname.com',
+  availability: 'Available for projects — Q1 2027',
+  location: 'Based in Singapore · Working worldwide',
+  email: 'hello@averytan.studio',
 
   socials: [
-    { label: 'GitHub', href: 'https://github.com/yourname' },
-    { label: 'LinkedIn', href: 'https://linkedin.com/in/yourname' },
-    { label: 'Dribbble', href: 'https://dribbble.com/yourname' },
+    { label: 'GitHub', href: 'https://github.com/averytan' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/averytan' },
+    { label: 'Dribbble', href: 'https://dribbble.com/averytan' },
   ],
 
   about: {
     title: 'A little about me',
     paragraphs: [
-      'I’m a designer and developer who cares about the small details — a well-chosen typeface, a gentle transition, a form that feels human. I like turning vague ideas into interfaces that are clear, warm, and genuinely useful.',
-      'Over the past few years I’ve worked with startups and small teams on product design, design systems, and front-end builds. When I’m not pushing pixels, you’ll find me sketching, drinking too much tea, or collecting far too many fonts.',
+      'I’m a product designer and frontend developer with six years of experience shipping web apps for early-stage teams. I care about clear hierarchy, fast interfaces, and the small details that make a product feel considered.',
+      'These days I split my time between product design and frontend builds — usually React, TypeScript, and a design system we can actually maintain. Before going independent, I worked in-house at a fintech and a travel startup.',
     ],
     facts: [
-      { label: 'Focus', value: 'Product design, front end' },
-      { label: 'Experience', value: '4+ years' },
+      { label: 'Focus', value: 'Product design & frontend' },
+      { label: 'Experience', value: '6 years' },
       { label: 'Toolbox', value: 'Figma, React, TypeScript' },
-      { label: 'Currently', value: 'Open to new work' },
+      { label: 'Currently', value: 'Booking Q1 2027' },
     ],
   },
 
   projects: [
     {
-      title: 'Project One',
+      title: 'Ledger',
       year: '2026',
       description:
-        'A short, concrete sentence about the problem you solved and the outcome. Keep it to what matters — one or two lines is perfect.',
+        'A budgeting dashboard for freelancers. Rebuilt onboarding and reporting so people reach their first useful insight in under a minute.',
       tags: ['Product design', 'React', 'Design system'],
-      href: '#',
-      tone: 'sky' as const,
+      href: 'https://example.com',
     },
     {
-      title: 'Project Two',
+      title: 'Northwind Studio',
       year: '2025',
       description:
-        'Another placeholder project. Mention your role, the team, and one result you are proud of, like a metric or a shipped feature.',
+        'A portfolio and booking site for an architecture practice. Image-first layout, flexible case studies, and a calm enquiry flow.',
+      tags: ['Web design', 'Next.js', 'CMS'],
+      href: 'https://example.com',
+    },
+    {
+      title: 'Pulse',
+      year: '2025',
+      description:
+        'A habit tracker built around gentle streaks and weekly reviews. Designed the core loop, then built the marketing site.',
       tags: ['Mobile app', 'UI/UX', 'Prototyping'],
-      href: '#',
-      tone: 'mint' as const,
-    },
-    {
-      title: 'Project Three',
-      year: '2025',
-      description:
-        'Use this space for a side project, a case study, or an experiment. Link the live site or a write-up so people can dig deeper.',
-      tags: ['Branding', 'Webflow', 'Front end'],
-      href: '#',
-      tone: 'sky' as const,
+      href: 'https://example.com',
     },
   ],
 
@@ -101,7 +100,7 @@ export const content = {
 
   contact: {
     title: 'Let’s work together.',
-    body: 'Have a project, a question, or just want to say hi? I read everything and usually reply within a day or two.',
+    body: 'Have a project in mind, or just want to compare notes? I read every message and usually reply within two working days.',
   },
 }
 

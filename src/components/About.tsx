@@ -43,7 +43,7 @@ export function About() {
           </dl>
 
           <p className="mt-7 text-sm text-muted">
-            Currently taking on a small number of projects for {new Date().getFullYear()}.
+            Currently booking projects for Q1 2027.
           </p>
         </div>
       </div>
