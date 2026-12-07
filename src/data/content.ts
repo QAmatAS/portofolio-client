@@ -9,6 +9,27 @@ export const content = {
   role: 'Product Designer & Frontend Developer',
   tagline:
     'I design and build calm, thoughtful digital products — the kind that feel effortless to use.',
+  headline: {
+    lead: 'Design that works.',
+    tail: 'Built to last.',
+  },
+  services: [
+    {
+      title: 'Product design',
+      description:
+        'Research, flows, interface design, and prototypes — from the first sketch to a product people can use.',
+    },
+    {
+      title: 'Frontend development',
+      description:
+        'Fast, accessible React and TypeScript builds with clean, maintainable code and careful motion.',
+    },
+    {
+      title: 'Design systems',
+      description:
+        'Tokens, components, and documentation that keep a growing product consistent and easy to extend.',
+    },
+  ],
   availability: 'Available for freelance projects',
   location: 'Based in Your City · Working worldwide',
   email: 'hello@yourname.com',
@@ -79,7 +100,7 @@ export const content = {
   ],
 
   contact: {
-    title: 'Let’s make something gentle and good.',
+    title: 'Let’s work together.',
     body: 'Have a project, a question, or just want to say hi? I read everything and usually reply within a day or two.',
   },
 }

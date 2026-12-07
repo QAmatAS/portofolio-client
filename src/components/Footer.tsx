@@ -2,27 +2,15 @@ import { content } from '../data/content'
 
 export function Footer() {
   return (
-    <footer className="py-6">
-      <div className="shell flex flex-col items-center justify-between gap-3 text-xs text-ink-soft sm:flex-row">
+    <footer className="border-t border-line">
+      <div className="shell flex flex-col items-start justify-between gap-4 py-7 text-xs text-muted sm:flex-row sm:items-center">
         <p>
-          © {new Date().getFullYear()} {content.name}. All rights reserved.
+          © {new Date().getFullYear()} {content.name}. Independent practice.
         </p>
         <div className="flex items-center gap-6">
-          <span className="hidden sm:inline">Built with React, Tailwind &amp; a little watercolor.</span>
-          <a
-            href="#top"
-            className="link-underline inline-flex items-center gap-1.5 font-medium transition-colors hover:text-ink"
-          >
-            Back to top
-            <svg viewBox="0 0 16 16" className="h-3 w-3" fill="none" aria-hidden="true">
-              <path
-                d="M8 13V3M4 7l4-4 4 4"
-                stroke="currentColor"
-                strokeWidth="1.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
+          <span className="hidden sm:inline">{content.location}</span>
+          <a href="#top" className="link-line transition-colors hover:text-ink">
+            Back to top ↑
           </a>
         </div>
       </div>

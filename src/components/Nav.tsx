@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import { content } from '../data/content'
 
 const links = [
-  { label: 'About', href: '#about' },
   { label: 'Work', href: '#work' },
-  { label: 'Skills', href: '#skills' },
+  { label: 'Services', href: '#services' },
+  { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -22,17 +22,15 @@ export function Nav() {
   return (
     <header
       className={`sticky top-0 z-40 border-b transition-colors duration-300 ${
-        scrolled
-          ? 'border-white/70 bg-paper/80 backdrop-blur-xl'
-          : 'border-transparent bg-transparent'
+        scrolled ? 'border-line bg-paper/90 backdrop-blur-md' : 'border-transparent bg-paper/70'
       }`}
     >
-      <div className="shell flex h-16 items-center justify-between gap-4">
-        <a href="#top" className="group flex items-center gap-3" aria-label="Back to top">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-sky-mist to-mint-mist font-display text-xs font-semibold text-ink shadow-[inset_0_0_0_1px_rgba(255,255,255,0.9)]">
-            {content.initials}
+      <div className="shell flex h-16 items-center justify-between gap-6">
+        <a href="#top" className="flex items-baseline gap-1" aria-label="Back to top">
+          <span className="font-display text-lg font-semibold tracking-[-0.03em]">
+            {content.name}
           </span>
-          <span className="font-display text-lg tracking-wide">{content.name}</span>
+          <span className="text-[10px] text-muted">®</span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
@@ -40,20 +38,24 @@ export function Nav() {
             <a
               key={link.href}
               href={link.href}
-              className="link-underline text-sm text-ink-soft transition-colors hover:text-ink"
+              className="text-sm text-muted transition-colors hover:text-ink"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <a href="#contact" className="btn-primary hidden !px-5 !py-2.5 md:inline-flex">
-            Say hello
+        <div className="flex items-center gap-3">
+          <span className="hidden items-center gap-2 text-xs text-muted lg:flex">
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            Available
+          </span>
+          <a href="#contact" className="btn-dark hidden !px-5 !py-2.5 !text-xs md:inline-flex">
+            Let’s talk
           </a>
           <button
             type="button"
-            className="grid h-10 w-10 place-items-center rounded-full border border-line bg-white/60 text-ink md:hidden"
+            className="grid h-10 w-10 place-items-center rounded-full border border-line text-ink md:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -82,17 +84,17 @@ export function Nav() {
 
       <div
         id="mobile-menu"
-        className={`overflow-hidden border-t border-white/70 bg-paper/95 backdrop-blur-xl transition-[max-height,opacity] duration-300 md:hidden ${
+        className={`overflow-hidden border-t border-line bg-paper transition-[max-height,opacity] duration-300 md:hidden ${
           open ? 'max-h-72 opacity-100' : 'max-h-0 opacity-0'
         }`}
       >
-        <nav className="shell flex flex-col gap-1 py-4" aria-label="Mobile">
+        <nav className="shell flex flex-col py-3" aria-label="Mobile">
           {links.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="rounded-xl px-3 py-2.5 text-sm text-ink-soft transition-colors hover:bg-sky-mist/60 hover:text-ink"
+              className="border-b border-line/70 py-3 text-sm text-muted transition-colors hover:text-ink"
             >
               {link.label}
             </a>
@@ -100,9 +102,9 @@ export function Nav() {
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="mt-2 rounded-xl bg-ink px-3 py-2.5 text-center text-sm font-medium text-paper"
+            className="mt-4 rounded-full bg-ink py-3 text-center text-sm font-medium text-paper"
           >
-            Say hello
+            Let’s talk
           </a>
         </nav>
       </div>
